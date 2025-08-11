@@ -1,8 +1,12 @@
 # blogclub
 
-A new Flutter project.
+The Blog club app is a news app UI that uses so many widgets of flutter and have a clean navigator like instagram
 
-## Getting Started
+Here is a preview of the app :
+
+https://github.com/user-attachments/assets/db4e01ee-b287-42ca-aa25-6fa4488e6f9e
+
+
 
 This project is a starting point for a Flutter application.
 
